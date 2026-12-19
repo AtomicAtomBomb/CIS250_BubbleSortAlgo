@@ -1,0 +1,83 @@
+John,Doe,Junior,Computer Science,3.75
+Jane,Smith,Sophomore,Electrical Engineering,3.89
+Michael,Johnson,Senior,Psychology,2.85
+Emily,Brown,Junior,Biology,3.95
+Amelia,Lopez,Sophomore,English Literature,3.28
+Benjamin,Martin,Senior,History,3.55
+David,Williams,Junior,Chemistry,3.20
+Jessica,Jones,Senior,Political Science,3.70
+Matthew,Davis,Sophomore,Mathematics,3.45
+Sarah,Miller,Junior,Finance,3.65
+Aiden,Reed,Freshman,Physics,2.67
+Isabella,Rossi,Freshman,Art History,3.67
+Lucas,Russell,Senior,Economics,3.88
+Luna,Scott,Freshman,Sociology,2.20
+Jacob,Hernandez,Sophomore,Anthropology,3.72
+Megan,King,Junior,Environmental Science,3.82
+Victoria,Wright,Freshman,Marketing,2.80
+Nathan,Scott,Senior,Communication,3.93
+Emma,Green,Sophomore,Foreign Languages,3.98
+Justin,Thompson,Senior,Chemical Engineering,3.25
+Sophia,Miller,Freshman,Business Administration,2.90
+Ethan,Perez,Sophomore,Computer Engineering,3.33
+Olivia,White,Senior,Neuroscience,3.85
+Daniel,Anderson,Junior,Criminal Justice,3.70
+Ava,Hall,Freshman,Graphic Design,3.20
+Logan,Carter,Sophomore,Industrial Design,3.45
+Tyler,Allen,Freshman,Business Administration,2.75
+Rebecca,Young,Sophomore,Psychology,3.15
+Gabriel,Roberts,Senior,Computer Science,3.80
+Stephanie,Turner,Junior,English Literature,3.60
+Madison,Campbell,Sophomore,Marketing,2.95
+Joseph,Parker,Senior,Political Science,3.40
+Julia,Evans,Freshman,Chemistry,3.25
+Kevin,Edwards,Sophomore,Mathematics,2.85
+Christina,Collins,Junior,Communication,3.55
+Austin,Stewart,Senior,History,3.70
+Alexis,Sanchez,Freshman,Psychology,2.90
+Brianna,Morris,Sophomore,Biology,3.35
+Zachary,Rogers,Junior,Finance,3.75
+Nicholas,Gray,Freshman,Computer Engineering,2.60
+Harper,Ramirez,Senior,Economics,3.90
+Alyssa,Perry,Sophomore,Sociology,3.30
+Ava,Hall,Freshman,Graphic Design,3.20
+Logan,Hughes,Sophomore,Industrial Design,3.45
+Jordan,Butler,Junior,Environmental Science,3.67
+Justin,Watson,Senior,Foreign Languages,3.85
+Kaylee,Barnes,Freshman,Chemical Engineering,2.55
+Jonathan,Bennett,Sophomore,Business Administration,3.10
+Morgan,James,Junior,Neuroscience,3.72
+Caroline,Hayes,Senior,Criminal Justice,3.80
+Alexander,Flores,Freshman,Anthropology,2.70
+Kaitlyn,Long,Sophomore,Political Science,3.50
+Peter,Foster,Junior,Computer Science,3.75
+Katherine,Ward,Senior,English Literature,3.95
+Emma,Diaz,Freshman,Chemistry,2.80
+David,Gonzalez,Sophomore,Psychology,3.25
+Sydney,Ramirez,Junior,Marketing,3.60
+Shawn,Hughes,Senior,Political Science,3.75
+William,Adams,Freshman,Computer Engineering,2.85
+Crystal,Price,Sophomore,Mathematics,3.30
+Bryan,Kelly,Junior,Finance,3.67
+Ethan,Perez,Senior,Economics,3.88
+Haley,Bailey,Freshman,Sociology,2.90
+Tiffany,Reed,Sophomore,Anthropology,3.35
+Devin,Russell,Junior,Environmental Science,3.70
+Brett,Griffin,Senior,Neuroscience,3.82
+Amber,Gardner,Freshman,Criminal Justice,2.75
+Emma,Johnson,Sophomore,Political Science,3.20
+Liam,Smith,Junior,English Literature,3.45
+Olivia,Williams,Senior,Computer Science,3.60
+Noah,Jones,Freshman,Electrical Engineering,2.95
+Ava,Brown,Sophomore,Psychology,3.10
+William,Davis,Junior,Biology,3.55
+Sophia,Miller,Senior,History,3.70
+Isabella,Wilson,Freshman,Chemistry,2.80
+James,Taylor,Sophomore,Mathematics,3.30
+Noah,Collins,Junior,Finance,3.67
+Charlotte,Moore,Senior,Computer Engineering,3.85
+Benjamin,Anderson,Freshman,Economics,2.70
+Amelia,Jackson,Sophomore,Sociology,3.25
+Elijah,Kelly,Junior,Anthropology,3.60
+Michael,Clark,Senior,Environmental Science,3.75
+Mia,Moore,Freshman,Neuroscience,2.90
